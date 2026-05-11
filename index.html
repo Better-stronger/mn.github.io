@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="我的个人主页 - 开发者 / 创作者" />
+    <title>我的个人主页</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+    <!-- Google Fonts - CN 域名适配 -->
+    <link rel="preconnect" href="https://fonts.googleapis.cn" />
+    <link rel="preconnect" href="https://fonts.gstatic.cn" crossorigin />
+    <link href="https://fonts.googleapis.cn/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">MyPage</a>
+        <button class="nav-toggle" id="navToggle" aria-label="切换菜单">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#about">关于</a></li>
+          <li><a href="#skills">技能</a></li>
+          <li><a href="#projects">项目</a></li>
+          <li><a href="#contact">联系</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">你好，我是</p>
+          <h1 class="hero-name">张小明</h1>
+          <p class="hero-title">全栈开发者 / 创意设计师</p>
+          <p class="hero-desc">
+            热爱用代码构建有趣的事物，追求优雅的设计与流畅的体验。
+            在技术与艺术的交汇处，创造属于自己的数字世界。
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">查看作品</a>
+            <a href="#contact" class="btn btn-outline">联系我</a>
+          </div>
+        </div>
+        <div class="hero-illustration">
+          <img
+            src="https://coze-coding-project.tos.coze.site/coze_storage_7638453111383883826/image/generate_image_8a1e3e68-4057-4c27-a4f6-ac5903aa26f6.jpeg?sign=1810002479-ce99f38521-0-208d1fe1d5598df4402d53cd3fff3b4d20c2fdab266b91c676aabd2b5d633598"
+            alt="开发者工作插图"
+            class="hero-img"
+            width="500"
+            height="400"
+          />
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>向下滚动</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="title-icon">&#128065;</span> 关于我
+        </h2>
+        <div class="about-grid">
+          <div class="about-card fade-in">
+            <div class="about-card-icon">&#127891;</div>
+            <h3>学习之路</h3>
+            <p>从第一行 Hello World 开始，逐步探索前后端开发、UI 设计与云架构。每一步都是成长，每一个 Bug 都是老师。</p>
+          </div>
+          <div class="about-card fade-in">
+            <div class="about-card-icon">&#128161;</div>
+            <h3>设计理念</h3>
+            <p>相信好的设计是看不见的。简洁、直觉、优雅——让用户感受不到设计的存在，却享受它带来的一切。</p>
+          </div>
+          <div class="about-card fade-in">
+            <div class="about-card-icon">&#127758;</div>
+            <h3>生活态度</h3>
+            <p>技术之外，喜欢阅读、摄影和咖啡。相信保持好奇心和开放心态，是最好的学习方式。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="title-icon">&#9889;</span> 技能树
+        </h2>
+        <div class="skills-grid">
+          <div class="skill-category fade-in">
+            <h3 class="skill-cat-title">前端开发</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">HTML / CSS</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">JavaScript / TypeScript</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">React / Next.js</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Vue.js</span>
+                  <span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category fade-in">
+            <h3 class="skill-cat-title">后端开发</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Node.js / Express</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Python / Flask</span>
+                  <span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">数据库 (PostgreSQL / MongoDB)</span>
+                  <span class="skill-pct">70%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Docker / 云部署</span>
+                  <span class="skill-pct">65%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category fade-in">
+            <h3 class="skill-cat-title">设计 & 工具</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Figma / UI 设计</span>
+                  <span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Git / GitHub</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Tailwind CSS</span>
+                  <span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Linux / Shell</span>
+                  <span class="skill-pct">70%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="title-icon">&#128640;</span> 项目展示
+        </h2>
+        <div class="projects-illustration">
+          <img
+            src="https://coze-coding-project.tos.coze.site/coze_storage_7638453111383883826/image/generate_image_62eeead0-0cab-4fe0-bc1c-a11ca071275f.jpeg?sign=1810002473-de76abe19c-0-af929fc7100cbfdba02d758dd5e7e91ed202cc2eb974a2731bae1ae149362757"
+            alt="项目灵感插图"
+            class="projects-img"
+            width="400"
+            height="300"
+          />
+        </div>
+        <div class="projects-grid">
+          <article class="project-card fade-in">
+            <div class="project-thumb" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+              <span class="project-tag">Web App</span>
+              <h3 class="project-thumb-title">智能笔记</h3>
+            </div>
+            <div class="project-body">
+              <h3>智能笔记应用</h3>
+              <p>基于 AI 的笔记管理工具，支持自动分类、智能搜索与 Markdown 编辑。</p>
+              <div class="project-tech">
+                <span>React</span><span>Node.js</span><span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">查看详情 &rarr;</a>
+                <a href="#" class="project-link">源代码</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card fade-in">
+            <div class="project-thumb" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+              <span class="project-tag">Design</span>
+              <h3 class="project-thumb-title">设计系统</h3>
+            </div>
+            <div class="project-body">
+              <h3>组件设计系统</h3>
+              <p>企业级 UI 组件库，包含 50+ 常用组件，支持主题定制与无障碍访问。</p>
+              <div class="project-tech">
+                <span>Vue 3</span><span>TypeScript</span><span>Storybook</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">查看详情 &rarr;</a>
+                <a href="#" class="project-link">源代码</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card fade-in">
+            <div class="project-thumb" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+              <span class="project-tag">Tool</span>
+              <h3 class="project-thumb-title">CLI 工具</h3>
+            </div>
+            <div class="project-body">
+              <h3>项目脚手架 CLI</h3>
+              <p>一键生成项目模板的命令行工具，支持多种框架与配置选项。</p>
+              <div class="project-tech">
+                <span>Node.js</span><span>Commander</span><span>npm</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">查看详情 &rarr;</a>
+                <a href="#" class="project-link">源代码</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">
+          <span class="title-icon">&#9993;</span> 联系我
+        </h2>
+        <div class="contact-wrapper">
+          <div class="contact-info fade-in">
+            <p class="contact-desc">
+              无论是项目合作、技术交流，还是只是想打个招呼，都欢迎联系我！
+            </p>
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-icon">&#128231;</span>
+                <div>
+                  <h4>邮箱</h4>
+                  <p>hello@example.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">&#128205;</span>
+                <div>
+                  <h4>位置</h4>
+                  <p>中国 · 北京</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">&#128279;</span>
+                <div>
+                  <h4>社交</h4>
+                  <div class="social-links">
+                    <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+                    <a href="#" class="social-link" aria-label="掘金">掘金</a>
+                    <a href="#" class="social-link" aria-label="知乎">知乎</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-illustration fade-in">
+            <img
+              src="https://coze-coding-project.tos.coze.site/coze_storage_7638453111383883826/image/generate_image_e5e03674-5ecb-40fd-a260-093d79167550.jpeg?sign=1810002473-32f266680b-0-b82d6bda96264ccf41dda0d4be98282a3830236cf746caca96548ba7ae4e0e8f"
+              alt="联系我插图"
+              class="contact-img"
+              width="400"
+              height="350"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 张小明 · 用热爱与代码构建</p>
+        <p class="footer-sub">
+          基于 HTML / CSS / JavaScript 构建 &middot; 可部署至
+          <a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a> 免费托管
+        </p>
+      </div>
+    </footer>
+
+    <script src="/scripts/main.js"></script>
+  </body>
+</html>
