@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="我的个人主页 - 开发者 / 创作者" />
     <title>我的个人主页</title>
-    <link rel="stylesheet" href="/styles/main.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/main.css" />
     <!-- Google Fonts - CN 域名适配 -->
     <link rel="preconnect" href="https://fonts.googleapis.cn" />
     <link rel="preconnect" href="https://fonts.gstatic.cn" crossorigin />
@@ -14,6 +15,20 @@
   <body>
     <!-- 导航栏 -->
     <nav class="navbar" id="navbar">
+      <!-- 动态状态栏 -->
+      <div class="status-bar">
+        <div class="status-container">
+          <!-- 地点项 -->
+          <div class="status-item">
+            <i class="fas fa-map-marker-alt status-icon"></i>
+            <span class="status-text">河南省 郑州市</span>
+          </div>
+          <div class="status-item">
+            <i class="far fa-calendar-alt status-icon"></i>
+            <span class="status-text">郑州大学</span>
+          </div>
+        </div>
+      </div>
       <div class="nav-container">
         <a href="#" class="nav-logo">MyPage</a>
         <button class="nav-toggle" id="navToggle" aria-label="切换菜单">
@@ -40,7 +55,7 @@
         <div class="hero-text">
           <p class="hero-greeting">你好，我是</p>
           <h1 class="hero-name">张小明</h1>
-          <p class="hero-title">全栈开发者 / 创意设计师</p>
+          <p class="hero-title">一名本科生</p>
           <p class="hero-desc">
             热爱用代码构建有趣的事物，追求优雅的设计与流畅的体验。
             在技术与艺术的交汇处，创造属于自己的数字世界。
@@ -52,7 +67,7 @@
         </div>
         <div class="hero-illustration">
           <img
-            src="https://coze-coding-project.tos.coze.site/coze_storage_7638453111383883826/image/generate_image_8a1e3e68-4057-4c27-a4f6-ac5903aa26f6.jpeg?sign=1810002479-ce99f38521-0-208d1fe1d5598df4402d53cd3fff3b4d20c2fdab266b91c676aabd2b5d633598"
+            src="images/picture0.png"
             alt="开发者工作插图"
             class="hero-img"
             width="500"
@@ -210,7 +225,7 @@
         </h2>
         <div class="projects-illustration">
           <img
-            src="https://coze-coding-project.tos.coze.site/coze_storage_7638453111383883826/image/generate_image_62eeead0-0cab-4fe0-bc1c-a11ca071275f.jpeg?sign=1810002473-de76abe19c-0-af929fc7100cbfdba02d758dd5e7e91ed202cc2eb974a2731bae1ae149362757"
+            src="./images/picture1.png"
             alt="项目灵感插图"
             class="projects-img"
             width="400"
@@ -289,14 +304,14 @@
                 <span class="contact-icon">&#128231;</span>
                 <div>
                   <h4>邮箱</h4>
-                  <p>hello@example.com</p>
+                  <p>mn2025@163.com</p>
                 </div>
               </div>
               <div class="contact-item">
                 <span class="contact-icon">&#128205;</span>
                 <div>
                   <h4>位置</h4>
-                  <p>中国 · 北京</p>
+                  <p>中国 · 河南</p>
                 </div>
               </div>
               <div class="contact-item">
@@ -305,7 +320,7 @@
                   <h4>社交</h4>
                   <div class="social-links">
                     <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
-                    <a href="#" class="social-link" aria-label="掘金">掘金</a>
+                    <a href="#" class="social-link" aria-label="掘金">力扣</a>
                     <a href="#" class="social-link" aria-label="知乎">知乎</a>
                   </div>
                 </div>
@@ -314,7 +329,7 @@
           </div>
           <div class="contact-illustration fade-in">
             <img
-              src="https://coze-coding-project.tos.coze.site/coze_storage_7638453111383883826/image/generate_image_e5e03674-5ecb-40fd-a260-093d79167550.jpeg?sign=1810002473-32f266680b-0-b82d6bda96264ccf41dda0d4be98282a3830236cf746caca96548ba7ae4e0e8f"
+              src="./images/picture2.png"
               alt="联系我插图"
               class="contact-img"
               width="400"
@@ -328,14 +343,11 @@
     <!-- 页脚 -->
     <footer class="footer">
       <div class="container">
-        <p>&copy; 2025 张小明 · 用热爱与代码构建</p>
-        <p class="footer-sub">
-          基于 HTML / CSS / JavaScript 构建 &middot; 可部署至
-          <a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a> 免费托管
+        <p>&copy; 2026 张小明 · 用热爱与代码构建</p>
         </p>
       </div>
     </footer>
 
-    <script src="/scripts/main.js"></script>
+    <script src="scripts/main.js"></script>
   </body>
 </html>
